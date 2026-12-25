@@ -7,7 +7,7 @@ permalink: /publications/
 
 
 
-- **[Preprint 2026]** ***Kechi Zhang***, Full-Duplex Agents: Rethinking the Agent Harness from Turns to Streams [[HTML]](https://zkcpku.github.io/OpenWebSkydive/) *(automated academic project page for convenient reading; contact [zhangkechi@pku.edu.cn](mailto:zhangkechi@pku.edu.cn) if any issue)*
+- **[Preprint 2026]** ***Kechi Zhang***, Full-Duplex Agents: Rethinking the Agent Harness from Turns to Streams [[HTML]](https://zkcpku.github.io/OpenWebSkydive/)
 
 - **[arXiv 2025]** ***Kechi Zhang***, Ge Li, Jia Li, Huangzhao Zhang, Jingjing Xu, Hao Zhu, Lecheng Wang, Jia Li, Yihong Dong, Jing Mai, Bin Gu, and Zhi Jin, Computational Thinking Reasoning in Large Language Models, arXiv preprint
 

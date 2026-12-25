@@ -57,7 +57,7 @@ Homepage: [Google Scholar](https://scholar.google.com/citations?user=6AuwtXwAAAA
 ## 📝 **Selected Publications (First Author)**
 
 - **Full-Duplex Agents** | *Technical Report 2026* | [[HTML]](https://zkcpku.github.io/OpenWebSkydive/)  
-  Rethinking the agent harness from blocking request-response turns to non-blocking real-time multimodal streams across Rust, TypeScript, and Python. *(Automated academic project page for convenient reading; feel free to contact [zhangkechi@pku.edu.cn](mailto:zhangkechi@pku.edu.cn) if any issue.)*
+  Rethinking the agent harness from blocking request-response turns to non-blocking real-time multimodal streams across Rust, TypeScript, and Python.
 
 - **SEAlign** | *ICSE 2026*  (CCF-A) | **🏆ACM SIGSOFT Distinguished Paper Award**
   A novel alignment framework aimed at bridging the gap between code generation models and real-world software engineering agent.
