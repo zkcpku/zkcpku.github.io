@@ -56,39 +56,44 @@ Homepage: [Google Scholar](https://scholar.google.com/citations?user=6AuwtXwAAAA
 
 ## 📝 **Selected Publications (First Author)**
 
-- **SEAlign** | *ICSE 2026*  (CCF-A) | **🏆ACM SIGSOFT Distinguished Paper Award**
+> *Note: The `[HTML]` links open automatically generated academic project pages for convenient reading. If you spot any issue, please feel free to contact me at [zhangkechi@pku.edu.cn](mailto:zhangkechi@pku.edu.cn).*
+
+- **Full-Duplex Agents** | *Technical Report 2026* | [[HTML]](https://zkcpku.github.io/OpenWebSkydive/) [[PDF]](https://zkcpku.github.io/OpenWebSkydive/paper.pdf) [[Code]](https://github.com/zkcpku/OpenWebSkydive)  
+  Rethinking the agent harness from blocking request-response turns to non-blocking real-time multimodal streams across Rust, TypeScript, and Python.
+
+- **SEAlign** | *ICSE 2026*  (CCF-A) | **🏆ACM SIGSOFT Distinguished Paper Award** | [[HTML]](/papers/sealign.html)
   A novel alignment framework aimed at bridging the gap between code generation models and real-world software engineering agent.
 
-- **StackTrans** | *NeurIPS 2025*  (CCF-A)
+- **StackTrans** | *NeurIPS 2025*  (CCF-A) | [[HTML]](/papers/stacktrans.html)
   StackTrans is an improved model based on the Transformer architecture, which addresses the performance bottleneck of traditional Transformers in processing context-free grammars (such as regular expressions and deterministic context-free grammars) by introducing a hidden state stack mechanism.
 
-- **CodeDPO** | *ACL 2025 Main Conference*  (CCF-A)
+- **CodeDPO** | *ACL 2025 Main Conference*  (CCF-A) | [[HTML]](/papers/codedpo.html)
   A preference optimization framework for code models that focuses on both correctness and efficiency without depending on external resources.
 
-- **FocusedDPO** | *ACL 2025 Finding*  (CCF-A)
+- **FocusedDPO** | *ACL 2025 Finding*  (CCF-A) | [[HTML]](/papers/focused-dpo.html)
   Fine-graind optimization for code models with Error-Prone Points Identification.
 
-- **CodeAgent** | *ACL 2024 Main Conference*  (CCF-A)
+- **CodeAgent** | *ACL 2024 Main Conference*  (CCF-A) | [[HTML]](/papers/codeagent.html)
   Integrating multiple programming assistance tools into large models for practical problem-solving.
   
-- **HiRoPE** | *ACL 2024 Main Conference*  (CCF-A)
+- **HiRoPE** | *ACL 2024 Main Conference*  (CCF-A) | [[HTML]](/papers/hirope.html)
   Introducing a plug-and-play length extension method for large code models.
   
-- **Self-Edit** | *ACL 2023 Main Conference*  (CCF-A)
+- **Self-Edit** | *ACL 2023 Main Conference*  (CCF-A) | [[HTML]](/papers/self-edit.html)
   Early exploration into the self-repair capability of large models in code generation.
   
-- **Hierarchy Transformer** | *ICPC 2023* & *EMSE 2024* | **🏆ACM SIGSOFT Distinguished Paper Award**  (CCF-B)
+- **Hierarchy Transformer** | *ICPC 2023* & *EMSE 2025* | **🏆ACM SIGSOFT Distinguished Paper Award**  (CCF-B) | [[HTML (ICPC)]](/papers/hierarchy-transformer.html) [[HTML (EMSE)]](/papers/emse-hierarchy.html)
   A novel Transformer structure for modeling both sequence and structural information in source code.
   
   We further pretrain the 125M code model with this new architecture.
   
-- **Heterogeneous Code GNN** | *ICPC 2022*  (CCF-B)
+- **Heterogeneous Code GNN** | *ICPC 2022*  (CCF-B) | [[HTML]](/papers/heterogeneous-code-gnn.html)
   Proposing a heterogeneous graph representation model for programs.
 
-- **ToolCoder**  
+- **ToolCoder** | [[HTML]](/papers/toolcoder.html)  
   Tool-enhanced learning method embedding external API search tools into code generation models.
   
-- **Code Generation Survey** | *SCIS 2024, CCF-A*  
+- **Code Generation Survey** | *SCIS 2024, CCF-A* | [[HTML]](/papers/code-gen-survey.html)  
   A comprehensive survey of code generation.
 
 ---
