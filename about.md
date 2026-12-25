@@ -45,33 +45,31 @@ permalink: /about/
 
 ## Main Research Papers
 
-> *Note: Automated `[HTML]` project pages are provided for convenient reading; please contact [zhangkechi@pku.edu.cn](mailto:zhangkechi@pku.edu.cn) if you spot any issue.*
-
-- **CodeAgent** | [[HTML]](/papers/codeagent.html)  
+- **CodeAgent**  
   *ACL 2024 Main Conference*  
   - Code generation work proposing a method to integrate multiple programming assistance tools into large models to solve practical programming problems
 
-- **HiRoPE** | [[HTML]](/papers/hirope.html)  
+- **HiRoPE**  
   *ACL 2024 Main Conference*  
   - Work on length extrapolation in large code models, proposing a plug-and-play length extension method that requires no training
 
-- **Self-Edit** | [[HTML]](/papers/self-edit.html)  
+- **Self-Edit**  
   *ACL 2023 Main Conference*  
   - Code generation work, one of the earliest explorations into the self-repair capability of large models in code generation
 
-- **Hierarchy Transformer** | [[HTML]](/papers/hierarchy-transformer.html)  
+- **Hierarchy Transformer**  
   *ICPC 2023*  
   ***🏆 ACM SIGSOFT Distinguished Paper Award 🏆***
   - Code representation work, proposing an improved Transformer structure for jointly modeling sequence information and structural information in source code
 
-- **Heterogeneous Code GNN** | [[HTML]](/papers/heterogeneous-code-gnn.html)  
+- **Heterogeneous Code GNN**  
   *ICPC 2022*  
   - Code representation work, proposing a heterogeneous graph representation model for programs, HGT-HPG, to model the graph structure information in code
 
-- **ToolCoder** | [[HTML]](/papers/toolcoder.html)  
+- **ToolCoder**  
   - Code generation work proposing a tool-enhanced learning method that embeds external API search tools (internet search engines and document search tools) into the code generation model
 
-- **Code Generation Survey** | [[HTML]](/papers/code-gen-survey.html)  
+- **Code Generation Survey**  
   *SCIS 2024, CCF-A*  
   - A comprehensive survey of code generation, summarizing related work in the field
 
